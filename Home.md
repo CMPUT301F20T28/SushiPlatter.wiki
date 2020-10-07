@@ -1,1 +1,2 @@
-Welcome to the SushiPlatter wiki!
+
+````**Welcome to the SushiPlatter wiki!**````
