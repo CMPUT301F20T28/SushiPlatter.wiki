@@ -3,7 +3,7 @@
 ## Team Members:
 * Jiabin Fan
 * Jiale Hu
-# Jinyu Shen
+* Jinyu Shen
 * Qianqiu Zhang
 * Shanzhi Zhang
 * Zhining He 
