@@ -52,20 +52,20 @@ RULE: As a **ROLE**, I want **GOAL**.
 |US 05.03.01|As a **borrower**, I want **to be notified of an accepted request**.|
 |US 05.04.01|As a **borrower**, I want **to view a list of books I have requested that are accepted, each book with its description, and owner username**.|
 
-# 6. Borrowing
+# 6.Borrowing
 |           | Description                                                |
 |---------- | ---------------------------------------------------------- |
 |US 06.01.01|As an **owner**, I want **to hand over a book by scanning the book ISBN code and denoting the book as borrowed**.|
 |US 06.02.01|As a **borrower**, I want **to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it**.|
 |US 06.03.01|As a **borrower**, I want **to view a list of books I am borrowing, each book with its description and owner username**. |
 
-# 7. Returning
+# 7.Returning
 |           | Description                                                |
 |---------- | ---------------------------------------------------------- |
 |US 07.01.01|As an **owner**, I want **to hand over a book by scanning the book ISBN code and denoting the book as borrowed**.|
 |US 07.02.01|As an **owner**, I want **to receive a returned book by scanning the book ISBN code to confirm I have it available**.|
 
-# 8. Photographs
+# 8.Photographs
 |           | Description                                                |
 |---------- | ---------------------------------------------------------- |
 |US 08.01.01|As an **owner**, I want **to optionally attach a photograph to a book of mine**.|
@@ -73,7 +73,7 @@ RULE: As a **ROLE**, I want **GOAL**.
 |US 08.02.01|As an **owner** or **borrower**, I **want to view any attached photograph for a book**.|
 
 
-# 9. Location
+# 9.Location
 |           | Description                                                |
 |---------- | ---------------------------------------------------------- |
 |US 09.01.01|As an **owner**, I want **to specify a geo location on a map of where to receive a book when I accept a request on the book**.|
