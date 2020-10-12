@@ -13,7 +13,10 @@
 -[Status](#Status)  
 -[Borrower_name](#Borrower_name)  
 -[Book_id](#Book_id)  
+-[Photographs](#Photographs)
 -[Owner](#Owner)
+
+### 3. 
 
 ***
 
@@ -36,7 +39,8 @@ Include a user's editable contact information.
 ## Status
 ## Borrower_name
 ## Book_id
-## Owner
+## Owner       
+## Photographs
 
 
 ***
