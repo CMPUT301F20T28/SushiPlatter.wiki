@@ -1,10 +1,24 @@
 # Content
-### [User](#user-1)
-[Owner](#owner)  [Borrower](#borrower)  [UserName](#username) [ContactInfo](#contactinfo)
-### [Book](#book-1)
-[Book_name](#Book_name) [Author](#Author) [ISBN](#ISBN) [Description](#Description) [Status](#Status) [Borrower_name](#Borrower_name) [Book_id](#Book_id) [Owner](#Owner)
+### 1. [User](#1user)
+-[Owner](#owner)  
+-[Borrower](#borrower)  
+-[UserName](#username)   
+-[ContactInfo](#contactinfo)
 
-# User
+### 2. [Book](#2book)
+-[Book_name](#Book_name)  
+-[Author](#Author)  
+-[ISBN](#ISBN)  
+-[Description](#Description) 
+-[Status](#Status)  
+-[Borrower_name](#Borrower_name)  
+-[Book_id](#Book_id)  
+-[Owner](#Owner)
+
+***
+
+
+# 1.User
 ## Owner
 A user who owns books.
 ## Borrower
@@ -14,7 +28,7 @@ Unique username for login and display publically.
 ## ContactInfo
 Include a user's editable contact information.
 
-# Book
+# 2.Book
 ## Book_name
 ## Author
 ## ISBN
@@ -24,3 +38,5 @@ Include a user's editable contact information.
 ## Book_id
 ## Owner
 
+
+***
