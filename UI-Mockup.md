@@ -1,13 +1,13 @@
 # UI Mockup
 
 ### User Login Activity:
-Allow users login their account when they first time download the app or finish the register. The switch can show or encrypt the password user enter in. The login button allow the user to enter the Main Page of the app. The Sign Up button will jump to the Register Activity.  
+Allow users login their account when they first time download the app or finish the register. The switch can show or encrypt the password user enter in. The login button allow the user to enter the [Main Page](Register_Activity.png) of the app. The Sign Up button will jump to the [Register Activity](#Register_Activity).  
 <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Main_Page.png" width="400" height="800" />
 
  
 ### User Sign Up Activity:
 Allow users to sign up with their personal information, unique Username and password. The program will auto generate a personal profile through the person information. The switch can show or encrypt the password user enter in. Press the login will jump back to Login Activity.  
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Register_Activity.png" width="400" height="800" />
+[<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Register_Activity.png" width="400" height="800" />|alt = Register_Activity]
  
 ### Main page:
 This Main page contain Bottom Navigation View and have three items: Mybooks fragment, Share fragment and Borrowed fragment. It also contain a Navigation View which shows the user name, user photo and some instant function. Press on the user photo will jump to the Personal Profile.
