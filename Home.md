@@ -9,7 +9,7 @@
 
 
 ## Project Part 2 Preparation
-* [App Terminology](https://github.com/huuuJL/binance-data-fetch/wiki/App-Terminology)
+* [App Terminology](https://github.com/huuuJL/binance-data-fetch/wiki/App-Terminology)  <- In progress
 * [UML Diagram](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/UML-Class-Diagram)
 * [UI Mockup](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/UI-Mockup)
 * [User Stories](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/User-Stories)
