@@ -29,14 +29,14 @@ In the Mybook selection, user’s status is the owner, user can add/edit the boo
 
 <a id="share">Share fragment:</a>
 -------------------
-In the Share selection, shows the all the book that all the users upload and the status is available, users can search for the book they want by entering the key word in the search bar above or use the filter in the right corner of the tool bar with the specific category that the book in. Each book (item) in the list view contains book image, Book name, Book description, Book status(always avaliable) and the owner’s name. Click on the item could go to the [sentRequest Activity](#sentq) to sent a book request to the owner. The message button between filter and search bar will notify the user if their book have a request or the user’s request have been accepted or denied.   
+In the Share selection, shows the all the book that all the users upload and the status is available, users can search for the book they want by entering the key word in the search bar above or use the filter in the right corner of the tool bar with the specific category that the book in. Each book (item) in the list view contains book image, Book name, Book description, Book status(always avaliable) and the owner’s name. Click on the item could go to the [sentRequest Activity](#sentr) to sent a book request to the owner. The message button between filter and search bar will notify the user if their book have a request or the user’s request have been accepted or denied.   
 
 <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Share_fragment.png" width="400" height="700" />  <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/image010.png" width="400" height="700" />    
 <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/image011.png" width="400" height="700" />  <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/image012.png" width="400" height="700" />
      
 <a id="borrowed">Borrowed fragment:</a>
 -------------------
-In borrowed selection, user’s status is borrower. For each book the user sent request (which means the user is not the book owner, and get it by borrow from other) will come to the Borrowed. Each book (item) in the list view contains book image, Book name, Book description, Book status(P: Pending(the book owner is deciding), T: Trade(The book owner accept the request), D: Deny(The book owner deny the request), B: Borrowed(have already borrowed)) and the owner’s name. And if the Book status become Trade you can click on the trade status jump to map Activity and see where could borrow the book in map, or click the trade item jump to the Scan Activity to scan the ISBN code to confirm that you have already get the book face to face from the owner, after both owner and borrower scan the ISBN code the trade status become Borrowed. Also when returning is the same.  
+In borrowed selection, user’s status is borrower. For each book the user sent request (which means the user is not the book owner, and get it by borrow from other) will come to the Borrowed. Each book (item) in the list view contains book image, Book name, Book description, Book status(P: Pending(the book owner is deciding), T: Trade(The book owner accept the request), D: Deny(The book owner deny the request), B: Borrowed(have already borrowed)) and the owner’s name. And if the Book status become Trade you can click on the trade status jump to [map Activity](#map) and see where could borrow the book in map, or click the trade item jump to the [Scan Activity](#scan) to scan the ISBN code to confirm that you have already get the book face to face from the owner, after both owner and borrower scan the ISBN code the trade status become Borrowed. Also when returning is the same.  
 
 <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Borrowed_fragment.png" width="400" height="700" />
  
@@ -60,3 +60,8 @@ This page shows the ISBN scanning process.
 <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/scan_Activity.png" width="400" height="700" />
 <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/image017.png" width="400" height="700" />
   
+<a id="sentr">Sent Request Activity:</a>
+-------------------
+This acitivity show the sent request page
+
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/image018.png" width="400" height="700" />
