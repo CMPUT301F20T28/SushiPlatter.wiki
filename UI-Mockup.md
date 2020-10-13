@@ -1,7 +1,7 @@
 # UI Mockup
 
 ### User Login Activity:
-Allow users login their account when they first time download the app or finish the register. The switch can show or encrypt the password user enter in. The login button allow the user to enter the [Main Page](#Mainpage) of the app. The Sign Up button will jump to the Register Activity.
+Allow users login their account when they first time download the app or finish the register. The switch can show or encrypt the password user enter in. The login button allow the user to enter the [Main Page](#mainpage) of the app. The Sign Up button will jump to the Register Activity.
 
 <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Main_Page.png" width="400" height="800" />
 
@@ -23,7 +23,7 @@ In the Mybook selection, user’s status is the owner, user can add/edit the boo
 <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/image007.png" width="400" height="800" />  <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/image008.png" width="400" height="800" />
 
 
-     <span id="hahaha"></span>
+<span id="mainpage"></span>
 ### Share fragment:
 In the Share selection, shows the all the book that all the users upload and the status is available, users can search for the book they want by entering the key word in the search bar above or use the filter in the right corner of the tool bar with the specific category that the book in. Each book (item) in the list view contains book image, Book name, Book description, Book status(always avaliable) and the owner’s name. Click on the item could go to the SentRequest Activity to sent a book request to the owner. The message button between filter and search bar will notify the user if their book have a request or the user’s request have been accepted or denied.   
 
