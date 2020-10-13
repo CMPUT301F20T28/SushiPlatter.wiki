@@ -12,7 +12,7 @@
 ## Project Part 2 Preparation
 * [App Terminology](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/App-Terminology)     
 * [UML Diagram](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/UML-Class-Diagram)
-* [UI Mockup](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/UI-Mockup)               <-- Wait for the screenshot image
+* [UI Mockup](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/UI-Mockup)               <-- Updated
 * [User Stories](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/User-Stories)       
 * [Product Backlog](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/projects/1)        <-- In progress
 * [Useful Materials](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/Useful-Materials) <-- In progress
