@@ -62,7 +62,7 @@ RULE: As a **ROLE**, I want **GOAL**.
 # 7.Returning
 |           | Description                                                |
 |---------- | ---------------------------------------------------------- |
-|US 07.01.01|As an **owner**, I want **to hand over a book by scanning the book ISBN code and denoting the book as borrowed**.|
+|US 07.01.01|As an **owner**, I want **to hand over a book I borrowed by scanning the book ISBN code to denote the book as available**.|
 |US 07.02.01|As an **owner**, I want **to receive a returned book by scanning the book ISBN code to confirm I have it available**.|
 
 # 8.Photographs
