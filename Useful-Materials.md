@@ -4,6 +4,6 @@
 * [Extract Text from the Image](https://www.youtube.com/watch?v=mmuz8qIWcL8)              
 * [Useful APIs](https://developers.google.com/android/guides/releases)       
 * [LatLng/Google APIs](https://developers.google.com/android/reference/com/google/android/gms/maps/model/LatLng.html)        
-* [material design icons](https://www.materialpalette.com/icons)
+* [Material Design Icons](https://www.materialpalette.com/icons)
 
 To be continue
