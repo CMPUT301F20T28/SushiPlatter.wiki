@@ -65,3 +65,9 @@ This page shows the ISBN scanning process.
 This acitivity show the sent request page
 
 <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/image018.png" width="400" height="700" />
+
+<a id="map">Map Activity:</a>
+-------------------
+This activity shows the location of the owner that the user want to borrow book from
+
+ <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/image019.png" width="400" height="700" />
