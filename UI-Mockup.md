@@ -11,8 +11,7 @@ Allow users to sign up with their personal information, unique Username and pass
  
 ### Main page:
 This Main page contain Bottom Navigation View and have three items: Mybooks fragment, Share fragment and Borrowed fragment. It also contain a Navigation View which shows the user name, user photo and some instant function. Press on the user photo will jump to the Personal Profile.    
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Mybooks.png" width="400" height="800" />   
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Navigation_View.png" width="400" height="800" />
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Mybooks.png" width="400" height="800" />   <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Navigation_View.png" width="400" height="800" />
    
 
 ### MyBook fragment
