@@ -9,6 +9,11 @@
 * [Zhining He](https://github.com/zhininghjl)
 
 
+| [Jiabin Fan](https://github.com/jiabinfan) | [Jiale Hu](https://github.com/huuuJL) | [Jinyu Shen](https://github.com/MitsurugiMeiya) | [Qianqiu Zhang](https://github.com/zqq66) | [Shanzhi Zhang](https://github.com/zhangshanzhi) | [Zhining He](https://github.com/zhininghjl) |
+| :---: |:---:| :---:| :---: |:---:| :---:|
+|[![](https://avatars3.githubusercontent.com/u/32993720?s=400&u=c515c2f72467113aebc9ec978979c6e307c628ec&v=4)]()|[![](https://avatars0.githubusercontent.com/u/7289019?s=400&v=4)]()|[![](https://avatars0.githubusercontent.com/u/46726311?s=400&u=e4d84c31c2c3cc924f198fc731be9d6ebd647338&v=4)]()&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;| [![](https://avatars2.githubusercontent.com/u/43324225?s=400&v=4)]()|[![](https://avatars1.githubusercontent.com/u/46692655?s=400&v=4)]()|[![](https://avatars0.githubusercontent.com/u/52364365?s=400&u=bcebd6fcbb812a1efcc830305bfb9a838a6ffb7b&v=4)]()|
+
+
 ## Project Part 2 Preparation
 * [App Terminology](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/App-Terminology)     
 * [UML Diagram](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/UML-Class-Diagram)
