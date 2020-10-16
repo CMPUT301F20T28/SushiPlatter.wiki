@@ -12,5 +12,7 @@
 * [UML Diagram](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/UML-Class-Diagram)
 * [UI Mockup](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/UI-Mockup)
 * [User Stories](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/User-Stories)       
+   * [Story Description](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/User-Stories/#sDescription)   
+   * [Storyboard Sequence](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/User-Stories/#Storyboard_Sequences)
 * [Product Backlog](https://github.com/CMPUT301F20T28/SushiPlatter/projects/1)        
 * [Useful Materials](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/Useful-Materials) 
