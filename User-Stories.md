@@ -1,6 +1,4 @@
 [User Stories on eClass](https://eclass.srv.ualberta.ca/mod/page/view.php?id=4597740)
-# Storyboard Sequences
-
 # Story Descriptions
 RULE: As a **ROLE**, I want **GOAL**.
 1. [Books](#1books)
@@ -81,5 +79,6 @@ RULE: As a **ROLE**, I want **GOAL**.
 |US 09.01.01|As an **owner**, I want **to specify a geo location on a map of where to receive a book when I accept a request on the book**.|
 |US 09.02.01|As a **borrower**, I want **to view the geo location of where to receive a book I will be borrowing**.|
 
+# Storyboard Sequences
 
 
