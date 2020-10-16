@@ -1,5 +1,16 @@
 # UI Mockup
 *Welcome to the mockup page* 😺<br/><br/>
+## Navigation🔍
+* [Login](#login)
+* [Sign-up](#sign)
+* [Main Page](#main)
+  * [Mybooks](#mybook)
+    * [Add/Edit Book Activity](#aed)
+  * [Share](#share)
+    * [Sent Request Activity](#sentr)
+  * [Borrowed](#borrowed)
+    * [Map Activity](#map)
+* [Personal Profile](#pfile)
 
 
 <a id="login">User Login Activity</a>
@@ -19,7 +30,7 @@ Users need to sign up with their personal information such as a unique username 
 ***
 <a id ="main">Main Page</a>
 -------------------
-The bottom of the main page contains a horizontal navigation bar that has three items: [Mybooks fragment](#mybook), [Share fragment](#share) and [Borrowed fragment](#borrowed). Swipe to the right from the left edge of the screen to display the vertical guide. This vertical navigation bar shows the username, profile photo and some instant function. Clicking profile photo will jump to the [Personal Profile](#pfile).  
+The bottom of the main page contains a horizontal navigation bar that has three items: [Mybooks fragment](#mybook), [Share Fragment](#share) and [Borrowed fragment](#borrowed). Swipe to the right from the left edge of the screen to display the vertical guide. This vertical navigation bar shows the username, profile photo and some instant function. Clicking profile photo will jump to the [Personal Profile](#pfile).  
   
 <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Mybooks.png" width="30%" height="30%" />
 <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Navigation_View.png" width="30%" height="30%" />
@@ -35,9 +46,9 @@ This page displays personal information, which contains information such as name
 <a id="mybook">MyBook Fragment</a>
 -------------------
 In My Books selection, the user's status is the owner of the book.
-* Add/Edit: By clicking the blue dot with the plus sign that is located at the bottom right, it will let the user add a new book. By clicking the blue dot with a plus sign in the lower right corner, the user can add a new book. By clicking an item in the current book list, and then clicking the same blue dot, the user will be allowed to edit the information of the selected book. Both actions will jump to [Add/Edit Book Activity] (#aed).
+* Add/Edit: By clicking the blue dot with the plus sign that is located at the bottom right, it will let the user add a new book. By clicking the blue dot with a plus sign in the lower right corner, the user can add a new book. By clicking an item in the current book list, and then clicking the same blue dot, the user will be allowed to edit the information of the selected book. Both actions will jump to [Add/Edit Book Activity](#aed).
 * Delete: Long press on an item, and then click "OK" in the pop-up window to delete a book. Click "Cancel" to cancel this operation.
-* Book information: Each book in the list contains an image (displayed default image as shown if no attached), name, description, status(B: Borrowed; AC: Accepted; R: Required; AV: Available), and the name of the borrower. Users can accept or deny the book request from others. By clicking the status R, the book owner can view the details of the borrower. After accepting the request, the status of the book will change to "AC", otherwise, the status will change back to "AV". The owner needs to click the status icon to [scan] (#scan) the ISBN code to confirm whether the book has been borrowed. The borrower needs to face the owner in order to scan the ISBN code for borrowing. Same process for returning the book.
+* Book information: Each book in the list contains an image (displayed default image as shown if no attached), name, description, status(B: Borrowed; AC: Accepted; R: Required; AV: Available), and the name of the borrower. Users can accept or deny the book request from others. By clicking the status R, the book owner can view the details of the borrower. After accepting the request, the status of the book will change to "AC", otherwise, the status will change back to "AV". The owner needs to click the status icon to [Scan](#scan) the ISBN code to confirm whether the book has been borrowed. The borrower needs to face the owner in order to scan the ISBN code for borrowing. Same process for returning the book.
 
 <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Add:Edit_Book_Activity.png" width="30%" height="30%" /> 
 
@@ -54,7 +65,7 @@ In My Books selection, the user's status is the owner of the book.
 -------------------
 In Share selection, it shows all the available books upload by all users. The users can search for the book they want by with keywords or use the filter.
 * Book information: Each book in the list contains an image, name, description, status(B: Borrowed; AC: Accepted; R: Required; AV: Available), and the name of the owner. <br/>
-* Send a borrow request: Click on the book can go to the [sentRequest Activity](#sentr) to send a book borrowing request to the owner.
+* Send a borrow request: Click on the book can go to the [Sent Request Activity](#sentr) to send a book borrowing request to the owner.
 
 <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Share_fragment.png" width="30%" height="30%" /> 
 
@@ -67,11 +78,11 @@ In Share selection, it shows all the available books upload by all users. The us
 <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/image010.png" width="30%" height="30%" />
  
 
-<a id="borrowed">Borrowed fragment</a>
+<a id="borrowed">Borrowed Fragment</a>
 -------------------
 In borrowed selection, the user's status is the borrower. For each book, the user(not the owner) sends a request to the owner.
 * Book information: Each book in the list contains an image, name, description, status(P: Pending, owner is deciding; T: Trade, owner accepted the request; D: Deny, owner denied the request; B: Borrowed, have already borrowed), and the name of the owner.
-* If the Book status becomes "Trade". The user can click on the trade status to jump to [map Activity](#map) and see the location for trading in the map or click the trade item to jump to the [Scan Activity](#scan) to scan the ISBN code for trading confirmation. Same process for returning the book.
+* If the Book status becomes "Trade". The user can click on the trade status to jump to [Map Activity](#map) and see the location for trading in the map or click the trade item to jump to the [Scan Activity](#scan) to scan the ISBN code for trading confirmation. Same process for returning the book.
 
 <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Borrowed_fragment.png" width="30%" height="30%" />
  
