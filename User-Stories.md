@@ -1,4 +1,5 @@
-# Story Descriptions
+<h1 id = "sDescription"> Story Descriptions </h1>   
+
 RULE: As a **ROLE**, I want **GOAL**.
 1. [Books](#1books)
 2. [User profile](#2user-profile)
@@ -78,6 +79,6 @@ RULE: As a **ROLE**, I want **GOAL**.
 |US 09.01.01|As an **owner**, I want **to specify a geo location on a map of where to receive a book when I accept a request on the book**.|
 |US 09.02.01|As a **borrower**, I want **to view the geo location of where to receive a book I will be borrowing**.|
 
-# Storyboard Sequences
+<h1 id = "Storyboard_Sequences"> Storyboard Sequences </h1>   
 
 ![](https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/story_sequence/part_2/part2_storysequence.svg)
