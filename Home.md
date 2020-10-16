@@ -1,7 +1,7 @@
 # Welcome to the SushiPlatter wiki!
 
 ## Team Members:
-* [Jiabin Fan](https://github.com/jiabinfan)
+//* [Jiabin Fan](https://github.com/jiabinfan)
 * [Jiale Hu](https://github.com/huuuJL)
 * [Jinyu Shen](https://github.com/MitsurugiMeiya)
 * [Qianqiu Zhang](https://github.com/zqq66)
