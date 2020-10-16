@@ -1,5 +1,5 @@
 [User Stories on eClass](https://eclass.srv.ualberta.ca/mod/page/view.php?id=4597740)
-#Storyboard Sequences
+# Storyboard Sequences
 
 # Story Descriptions
 RULE: As a **ROLE**, I want **GOAL**.
