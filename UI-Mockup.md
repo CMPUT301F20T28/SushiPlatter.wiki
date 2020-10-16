@@ -4,13 +4,13 @@
 * [Login](#login)
 * [Sign-up](#sign)
 * [Main Page](#main)
+  * [Personal Profile](#pfile)
   * [Mybooks](#mybook)
     * [Add/Edit Book Activity](#aed)
   * [Share](#share)
     * [Sent Request Activity](#sentr)
   * [Borrowed](#borrowed)
     * [Map Activity](#map)
-* [Personal Profile](#pfile)
 
 
 <a id="login">User Login Activity</a>
