@@ -80,4 +80,4 @@ RULE: As a **ROLE**, I want **GOAL**.
 
 # Storyboard Sequences
 
-
+[![](https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/story_sequence/part_2/part2_storysequence.svg)]()
