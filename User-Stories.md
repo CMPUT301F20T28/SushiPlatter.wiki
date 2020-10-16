@@ -1,5 +1,7 @@
 [User Stories on eClass](https://eclass.srv.ualberta.ca/mod/page/view.php?id=4597740)
-# Content
+#Storyboard Sequences
+
+# Story Descriptions
 RULE: As a **ROLE**, I want **GOAL**.
 1. [Books](#1books)
 2. [User profile](#2user-profile)
