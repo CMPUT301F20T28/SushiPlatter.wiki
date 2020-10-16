@@ -1,5 +1,5 @@
 # UI Mockup
-*Welcome to the mockup page* 😺<br/><br/>
+*Welcome to the mockup page* 😺<br/>
 ## Navigation🔍
 * [Login](#login)
 * [Sign-up](#sign)
@@ -11,6 +11,8 @@
     * [Sent Request Activity](#sentr)
   * [Borrowed](#borrowed)
     * [Map Activity](#map)
+
+***
 
 
 <a id="login">User Login Activity</a>
