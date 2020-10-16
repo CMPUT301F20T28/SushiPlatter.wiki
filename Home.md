@@ -1,12 +1,12 @@
 # Welcome to the SushiPlatter wiki!
 
 ## Team Members:
-* Jiabin Fan
-* Jiale Hu
-* Jinyu Shen
-* Qianqiu Zhang
-* Shanzhi Zhang
-* Zhining He 
+* [Jiabin Fan](https://github.com/jiabinfan)
+* [Jiale Hu](https://github.com/huuuJL)
+* [Jinyu Shen](https://github.com/MitsurugiMeiya)
+* [Qianqiu Zhang](https://github.com/zqq66)
+* [Shanzhi Zhang](https://github.com/zhangshanzhi)
+* [Zhining He](https://github.com/zhininghjl)
 
 
 ## Project Part 2 Preparation
