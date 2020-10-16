@@ -22,31 +22,6 @@ not linked externally. The UML diagram(s) may be reverse engineered from code, b
 <h3>Submission Procedure</h3>
 <p>Use GitHub. If you use an external tool to create a deliverable, put a copy of it in GitHub.<br></p>
 <h3>Individual Task and Peer Review Form</h3>
-<p>After the due date, each member must complete an assessment form to describe his or her individual contribution to the project for this stage, and to review the performance of the other members.</p><p><br></p></div></div><div class="submissionstatustable"><h3>Submission status</h3><div class="box py-3 boxaligncenter submissionsummarytable"><table class="generaltable">
-<tbody><tr class="">
-<th class="cell c0" style="" scope="row">Submission status</th>
-<td class="cell c1 lastcol" style="">This assignment does not require you to submit anything online</td>
-</tr>
-<tr class="">
-<th class="cell c0" style="" scope="row">Grading status</th>
-<td class="submissionnotgraded cell c1 lastcol" style="">Not graded</td>
-</tr>
-<tr class="">
-<th class="cell c0" style="" scope="row">Due date</th>
-<td class="cell c1 lastcol" style="">Friday, 16 October 2020, 4:00 PM</td>
-</tr>
-<tr class="">
-<th class="cell c0" style="" scope="row">Time remaining</th>
-<td class="cell c1 lastcol" style="">19 hours 15 mins</td>
-</tr>
-<tr class="">
-<th class="cell c0" style="" scope="row">Last modified</th>
-<td class="cell c1 lastcol" style="">-</td>
-</tr>
-<tr class="lastrow">
-<th class="cell c0" style="" scope="row">Submission comments</th>
-<td class="cell c1 lastcol" style=""><div class="box py-3 boxaligncenter plugincontentsummary summary_assignsubmission_comments_3634919"><div class="commentscontainer"><div style="display:none" id="cmt-tmpl"><div class="comment-message"><div class="comment-message-meta mr-3"><span class="picture">___picture___</span><span class="user">___name___</span> - <span class="time">___time___</span></div><div class="text">___content___</div></div></div><div class="mdl-left"><a class="showcommentsnonjs" href="https://eclass.srv.ualberta.ca/mod/assign/view.php?id=4353824&amp;rownum=0&amp;useridlistid=5f89090e16a0d607150982&amp;action&amp;nonjscomment=1&amp;comment_itemid=3634919&amp;comment_context=6121070&amp;comment_component=assignsubmission_comments&amp;comment_area=submission_comments">Show comments</a><a class="comment-link" id="comment-link-5f89090e337f0" href="#" role="button" aria-expanded="false"><i class="icon fa fa-caret-right fa-fw " title="Comments" aria-label="Comments"></i><span id="comment-link-text-5f89090e337f0">Comments (0)</span></a><div id="comment-ctrl-5f89090e337f0" class="comment-ctrl"><ul id="comment-list-5f89090e337f0" class="comment-list"><li class="first"></li></ul><div id="comment-pagination-5f89090e337f0" class="comment-pagination"></div><div class="comment-area"><div class="db"><textarea name="content" rows="2" id="dlg-content-5f89090e337f0" aria-label="Add a comment..." cols="20" style="color: grey;"></textarea></div><div class="fd" id="comment-action-5f89090e337f0"><a id="comment-action-post-5f89090e337f0" href="#">Save comment</a><span> | </span><a id="comment-action-cancel-5f89090e337f0" href="#">Cancel</a></div></div><div class="clearer"></div></div></div></div></div></td>
-</tr>
-</tbody>
-</table>
+<p>After the due date, each member must complete an assessment form to describe his or her individual contribution to the project for this stage, and to review the performance of the other members.</p><p><br></p></div></div><div class="submissionstatustable">
+
 </div></div></div>
