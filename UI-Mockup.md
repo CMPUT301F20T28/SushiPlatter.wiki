@@ -52,7 +52,7 @@ In My Books selection, the user's status is the owner of the book.
 * Delete: Long press on an item, and then click "OK" in the pop-up window to delete a book. Click "Cancel" to cancel this operation.
 * Book information: Each book in the list contains an image (displayed default image as shown if no attached), name, description, status(B: Borrowed; AC: Accepted; R: Required; AV: Available), and the name of the borrower. Users can accept or deny the book request from others. By clicking the status R, the book owner can view the details of the borrower. After accepting the request, the status of the book will change to "AC", otherwise, the status will change back to "AV". The owner needs to click the status icon to [Scan](#scan) the ISBN code to confirm whether the book has been borrowed. The borrower needs to face the owner in order to scan the ISBN code for borrowing. Same process for returning the book.
 
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Add:Edit_Book_Activity.png" width="30%" height="30%" /> 
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/AddEdit.png" width="30%" height="30%" /> 
 
 * Search bar: A search field that allows users to search books with keywords.
 * Notification: A message button that locates at the right of the search bar. It notifies the user if there is a borrowing request or the feedback decision of the request.
