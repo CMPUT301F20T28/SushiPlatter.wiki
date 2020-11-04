@@ -94,10 +94,11 @@ In borrowed selection, the user's status is the borrower. For each book, the use
 This page is responsible for adding a book and editing the information. The app allows users to save information about the book, such as book name, author name, ISBN code, and the description of the book. 
 * Image: User can upload a photo of the book.
 * Description field: By clicking the camera in the box, the user can scan the ISBN code to get text descriptions automatically.
-* Solid Button: show the current status of the book.
+* Status Button: prompts user to pick status for the book, and show the current status.
+* Ok Button: confirm update to the new data.
 
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/image015.png" width="30%" height="30%" />
-
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/add_edit_new%20.png" width="30%" height="30%" />
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/add_edit_book_status_popup.png" width="30%" height="30%" />
   
 <a id="sentr">Sent Request Activity</a>
 -------------------
