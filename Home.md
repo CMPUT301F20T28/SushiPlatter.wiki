@@ -21,7 +21,8 @@
 ## [Project Part 3 Half-Way Checkpoint](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/Part3-Description)
 * [UML Diagram]
 * [UI Mockup]
-* [User Stories]
+* [User Stories](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/User-Stories)
    * [Story Description](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/User-Stories/#sDescription)   
    * [Storyboard Sequence]
-* [Product Backlog]  
+* [Intent Test](https://github.com/CMPUT301F20T28/SushiPlatter/tree/main/301pro/app/src/androidTest/java/com/example/a301pro)
+* [Product Backlog](https://github.com/CMPUT301F20T28/SushiPlatter/projects/1)
