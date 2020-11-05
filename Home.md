@@ -16,3 +16,12 @@
    * [Storyboard Sequence](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/User-Stories/#Storyboard_Sequences)
 * [Product Backlog](https://github.com/CMPUT301F20T28/SushiPlatter/projects/1)        
 * [Useful Materials](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/Useful-Materials) 
+
+
+## [Project Part 3 Half-Way Checkpoint](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/Part3-Description)
+* [UML Diagram]
+* [UI Mockup]
+* [User Stories]
+   * [Story Description](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/User-Stories/#sDescription)   
+   * [Storyboard Sequence]
+* [Product Backlog]  
