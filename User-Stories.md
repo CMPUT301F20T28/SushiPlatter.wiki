@@ -80,5 +80,9 @@ RULE: As a **ROLE**, I want **GOAL**.
 |US 09.02.01|As a **borrower**, I want **to view the geo location of where to receive a book I will be borrowing**.|
 
 <h1 id = "Storyboard_Sequences"> Storyboard Sequences </h1>   
-
+* [part 2](https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/story_sequence/part_2/part2_storysequence.svg)
+* [Part 3](https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/story_sequence/part_3/part3_storysequence.svg)
+Part 2</br>
 ![](https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/story_sequence/part_2/part2_storysequence.svg)
+----
+Part 3</br>
