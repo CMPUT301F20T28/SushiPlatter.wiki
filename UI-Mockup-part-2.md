@@ -1,4 +1,4 @@
-# UI Mockup
+# UI Mockup -- part 2
 *Welcome to the mockup page* 😺<br/>
 ## Navigation🔍
 * [Login](#login)
