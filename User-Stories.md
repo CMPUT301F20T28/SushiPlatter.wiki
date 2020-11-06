@@ -1,4 +1,4 @@
-<h1 id = "sDescription"> Story Descriptions </h1>   
+# Story Descriptions
 
 RULE: As a **ROLE**, I want **GOAL**.
 1. [Books](#1books)
@@ -11,7 +11,7 @@ RULE: As a **ROLE**, I want **GOAL**.
 8. [Photographs](#8photographs)
 9. [Location](#9location)
 
-# 1.Books
+## 1.Books
 |           | Description                                                |
 |---------- | ---------------------------------------------------------- |
 |US 01.01.01|As an **owner**, I want **to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN)**.|
@@ -22,20 +22,20 @@ RULE: As a **ROLE**, I want **GOAL**.
 |US 01.06.01|As an **owner**, I want **to view and edit a book description in my books**.|
 |US 01.07.01|As an **owner**, I want **to delete a book in my books**.|
 
-# 2.User Profile
+## 2.User Profile
 |           | Description                                                |
 |---------- | ---------------------------------------------------------- |
 |US 02.01.01|As an **owner** or **borrower**, I want **a profile with a unique username and my contact information**.|
 |US 02.02.01|As an **owner** or **borrower**, I want **to edit the contact information in my profile**.|
 |US 02.03.01|As an **owner** or **borrower**, I want **to retrieve and show the profile of a presented username**.|
 
-# 3.Searching
+## 3.Searching
 |           | Description                                                |
 |---------- | ---------------------------------------------------------- |
 |US 03.01.01|As a **borrower**, I want **to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword**.|
 |US 03.02.01|As a **borrower**, I want **search results to show each book with its description, owner username, and status**.|
 
-# 4.Requesting
+## 4.Requesting
 |           | Description                                                |
 |---------- | ---------------------------------------------------------- |
 |US 04.01.01|As a **borrower**, I want **to request a book that is not currently accepted or borrowed**.|
@@ -44,7 +44,7 @@ RULE: As a **ROLE**, I want **GOAL**.
 |US 04.04.01|As an **owner**, I want **to view all the requests on one of my books**.|
 
 
-# 5.Accepting
+## 5.Accepting
 |           | Description                                                |
 |---------- | ---------------------------------------------------------- |
 |US 05.01.01|As an **owner**, I want **to accept a request on one of my books**. (Any other requests on the book are declined.)|
@@ -52,20 +52,20 @@ RULE: As a **ROLE**, I want **GOAL**.
 |US 05.03.01|As a **borrower**, I want **to be notified of an accepted request**.|
 |US 05.04.01|As a **borrower**, I want **to view a list of books I have requested that are accepted, each book with its description, and owner username**.|
 
-# 6.Borrowing
+## 6.Borrowing
 |           | Description                                                |
 |---------- | ---------------------------------------------------------- |
 |US 06.01.01|As an **owner**, I want **to hand over a book by scanning the book ISBN code and denoting the book as borrowed**.|
 |US 06.02.01|As a **borrower**, I want **to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it**.|
 |US 06.03.01|As a **borrower**, I want **to view a list of books I am borrowing, each book with its description and owner username**. |
 
-# 7.Returning
+## 7.Returning
 |           | Description                                                |
 |---------- | ---------------------------------------------------------- |
 |US 07.01.01|As an **owner**, I want **to hand over a book I borrowed by scanning the book ISBN code to denote the book as available**.|
 |US 07.02.01|As an **owner**, I want **to receive a returned book by scanning the book ISBN code to confirm I have it available**.|
 
-# 8.Photographs
+## 8.Photographs
 |           | Description                                                |
 |---------- | ---------------------------------------------------------- |
 |US 08.01.01|As an **owner**, I want **to optionally attach a photograph to a book of mine**.|
@@ -73,16 +73,27 @@ RULE: As a **ROLE**, I want **GOAL**.
 |US 08.02.01|As an **owner** or **borrower**, I **want to view any attached photograph for a book**.|
 
 
-# 9.Location
+## 9.Location
 |           | Description                                                |
 |---------- | ---------------------------------------------------------- |
-|US 09.01.01|As an **owner**, I want **to specify a geo location on a map of where to receive a book when I accept a request on the book**.|
-|US 09.02.01|As a **borrower**, I want **to view the geo location of where to receive a book I will be borrowing**.|
+|US 09.01.01|As an **owner**, I want **to specify geolocation on a map of where to receive a book when I accept a request on the book**.|
+|US 09.02.01|As a **borrower**, I want **to view the geolocation of where to receive a book I will be borrowing**.|
 
-<h1 id = "Storyboard_Sequences"> Storyboard Sequences </h1>   
-* [part 2](https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/story_sequence/part_2/part2_storysequence.svg)
-* [Part 3](https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/story_sequence/part_3/part3_storysequence.svg)
-Part 2</br>
-![](https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/story_sequence/part_2/part2_storysequence.svg)
-----
-Part 3</br>
+***
+
+# Storyboard Sequences
+* [Part 2](#p2)
+* [Part 3](#p3)
+
+<a id="p2">Part 2</a>
+---
+### [download part 2 source image](https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/story_sequence/part_2/part2_storysequence.svg)
+</br></br>
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/story_sequence/part_2/part2_storysequence.svg" />
+
+
+<a id="p3">Part 3</a>
+---
+### [download part 3 source image](https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/story_sequence/part_3/part3_storysequence.svg)
+</br></br>
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/story_sequence/part_3/part3_storysequence.svg" />
