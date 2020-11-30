@@ -29,3 +29,14 @@
 * [Unit Tests](https://github.com/CMPUT301F20T28/SushiPlatter/tree/main/301pro/app/src/test/java/com/example/a301pro)
 * [Product Backlog](https://github.com/CMPUT301F20T28/SushiPlatter/projects/1)
 * [Javadoc](https://huuujl.github.io/CMPUT301F20T28.github.io/)
+
+
+## [Project Part 4 -- Final Checkpoint]
+* [UML Diagram]
+* [User Stories]
+   * [Story Description]
+   * [Storyboard Sequence]
+* [Intent Tests]
+* [Unit Tests]
+* [Product Backlog]
+* [Javadoc]
