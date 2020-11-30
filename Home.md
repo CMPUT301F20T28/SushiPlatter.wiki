@@ -37,4 +37,4 @@
 * [Product Backlog](https://github.com/CMPUT301F20T28/SushiPlatter/projects/1)
 * [Javadoc](https://huuujl.github.io/CMPUT301F20T28.github.io/)
 * [Sprint Planning](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/SprintPlanning)
-* [Demo Video]
+* [Demo Video](https://drive.google.com/file/d/1_b0u2OgGa0xPmr0kpmXaeC-OYblSsZmS/view?usp=sharing)
