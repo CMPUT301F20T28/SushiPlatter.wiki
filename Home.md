@@ -32,9 +32,9 @@
 
 
 ## [Project Part 4 -- Final Checkpoint](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/Project-Part-4----Final-Checkpoint)
-* [UML Diagram]
-* [User Stories]
-   * [Story Description]
+* [UML Diagram](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/UML-Class-Diagram)
+* [User Stories](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/User-Stories)
+   * [Story Description](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/User-Stories/#sDescription)   
    * [Storyboard Sequence]
 * [Intent Tests]
 * [Unit Tests]
