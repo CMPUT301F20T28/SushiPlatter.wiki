@@ -40,3 +40,5 @@
 * [Unit Tests](https://github.com/CMPUT301F20T28/SushiPlatter/tree/main/301pro/app/src/test/java/com/example/a301pro)
 * [Product Backlog](https://github.com/CMPUT301F20T28/SushiPlatter/projects/1)
 * [Javadoc](https://huuujl.github.io/CMPUT301F20T28.github.io/)
+* [Sprint Planning and Reviews]()
+* [Demo Video]()
