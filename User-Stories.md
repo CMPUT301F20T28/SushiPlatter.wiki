@@ -97,3 +97,9 @@ RULE: As a **ROLE**, I want **GOAL**.
 ### [download part 3 source image](https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/story_sequence/part_3/part3_storysequence.svg)
 </br></br>
 <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/story_sequence/part_3/part3_storysequence.svg" />
+
+<a id="p4">Part 4</a>
+---
+### [download part 4 source image](https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/story_sequence/part_4/part4_storysequence.png)
+</br></br>
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/story_sequence/part_4/part4_storysequence.png" />
