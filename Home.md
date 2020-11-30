@@ -36,7 +36,7 @@
 * [User Stories](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/User-Stories)
    * [Story Description](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/User-Stories/#sDescription)   
    * [Storyboard Sequence]
-* [Intent Tests]
-* [Unit Tests]
-* [Product Backlog]
+* [Intent Tests](https://github.com/CMPUT301F20T28/SushiPlatter/tree/main/301pro/app/src/androidTest/java/com/example/a301pro)
+* [Unit Tests](https://github.com/CMPUT301F20T28/SushiPlatter/tree/main/301pro/app/src/test/java/com/example/a301pro)
+* [Product Backlog](https://github.com/CMPUT301F20T28/SushiPlatter/projects/1)
 * [Javadoc]
