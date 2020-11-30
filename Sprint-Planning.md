@@ -78,11 +78,13 @@ Jiabin Fan
 Zhining He
 > * US 01.07.01	As an owner, I want to delete a book in my books.
 >
-> * US 04.04.01	As an owner, I want to view all the requests on one of my books.
+> * US 02.03.01 As an owner or borrower, I want to retrieve and show the profile of a presented username.
 >
-> * US 08.02.01	As an owner, I want to delete any attached photograph for a book of mine.
+> * US 04.04.01 As an owner, I want to view all the requests on one of my books.
 >
-> Record video. Write intent tests. Update UI. Write Javadoc. Update wiki.
+> * US 08.02.01 As an owner, I want to delete any attached photograph for a book of mine.
+>
+> Record video. Fix bugs. Write intent tests. Update UI. Write Javadoc. Update wiki.
 
 #
 Shenjin Yu
