@@ -32,7 +32,7 @@
 
 ## [Project Part 4 -- Final Checkpoint](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/Project-Part-4----Final-Checkpoint)
 * [Storyboard Sequence](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/User-Stories#download-part-4-source-image)
-* [Intent Tests](https://github.com/CMPUT301F20T28/SushiPlatter/tree/main/301pro/app/src/androidTest/java/com/example/a301pro)
+* [Intent Tests](https://github.com/CMPUT301F20T28/SushiPlatter/tree/main/301pro/app/src/androidTest/java/com/example/a301pro) -- non trivial test for functionality
 * [Unit Tests](https://github.com/CMPUT301F20T28/SushiPlatter/tree/main/301pro/app/src/test/java/com/example/a301pro)
 * [Product Backlog](https://github.com/CMPUT301F20T28/SushiPlatter/projects/1)
 * [Javadoc](https://huuujl.github.io/CMPUT301F20T28.github.io/)
