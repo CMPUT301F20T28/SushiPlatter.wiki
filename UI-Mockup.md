@@ -56,74 +56,99 @@ This page displays personal information, which contains information such as name
 <a id="mybooks">MyBooks</a>
 -------------------
 In MyBooks selection, all displayed books are owned by the current user.
-* Add / Edit a book: By clicking the blue dot with the plus sign that is located at the bottom right, it will let the user add a new book. By clicking a book in the current list, it will let the user edit the information of the selected book. Both actions will jump to [Add/Edit Book](#aed).
+* [Add/Edit Book](#aed): By clicking the blue dot with the plus sign that is located at the bottom right, it will let the user add a new book. By clicking a book in the current list, it will let the user edit the information of the selected book. Both actions will jump to [Add/Edit Book](#aed).
 * Delete: Long press on an item, and then click "OK" in the pop-up window to delete a book. Click "Cancel" to cancel this operation.
 * Book information: Each book contains a photo, name, description, status(Borrowed; Available; Accepted; Requested), and the name of the borrower. Users can accept or deny the book request from others. The status of those books that have accepted borrowing request will show as "Accepted", and for those that have confirmed borrowed will show as "Borrowed". Otherwise, the status is "Available". 
-
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/3.png" width="30%" height="30%" />
-
 * Search box: let use search books with keywords.
-* Filter: icon with 3 parallel lines icon that locates at the most right. It fetches owned books with selected book status.
-* Message notification center: envelope button locates in between the filter and the search box. It notifies the user if there is any feedback or decision of the borrowing.
+* [Filter](#filter): icon with 3 parallel lines icon that locates at the most right. It fetches owned books with selected book status.
+* [Message Notification](#message): envelope button locates in between the filter and the search box. It notifies the user if there is any feedback or decision of the borrowing.
 
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/13.png" width="30%" height="30%" />
 <img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/3.png" width="30%" height="30%" />
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/18.png" width="30%" height="30%" /<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/17.png" width="30%" height="30%" />
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/12.png" width="30%" height="30%" />
+
+
+<a id="aed">Add/Edit Book</a>
+-------------------
+Lets user update information about the book.
+* Image: User can upload a photo of the book as well as removing.
+* Description: hand type or scanning the ISBN code to get descriptions in text.
+* Status: Show the current status of the book (default is "Available").
+* Ok Button: confirm an update.
+* Back Button: cancel edition and return back to the previous page.
+
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/11.png" width="30%" height="30%" />
 
 
 <a id="share">Share Library</a>
 -------------------
-In Share selection, it shows all the available books upload by all users. The users can search for the book they want by with keywords or use the filter.
-* Book information: Each book in the list contains an image, name, description, status(B: Borrowed; AC: Accepted; R: Required; AV: Available), and the name of the owner. <br/>
-* Send a borrow request: Click on the book can go to the [Sent Request Activity](#sentr) to send a book borrowing request to the owner.
+In Share selection, it shows all the available books.
+* Book information: Each sharable book has a photo, book name, description, and the username of the owner. Book status is always available in the share library.<br/>
+* Send a borrow request: Click on the book can [Sent Request to Borrow](#sentr) to the owner.
+* By clicking the username, the user can view the profile of the owner. 
+* Search box: let use search books with keywords.
+* [Message Notification](#message): envelope button locates on the right side. It notifies the user if there is any feedback or decision of the borrowing.
 
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Share_fragment.png" width="30%" height="30%" /> 
-
-* Search bar: A search field that allows users to search books with keywords.
-* Notification: A message button that locates at the right of the search bar. It notifies the user if there is a borrowing request or the feedback decision of the request.
-* Filter: A 3 parallel horizontal lines icon that that locates at the right of the Notification. It shows books that matched a specific status.
-
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part3_ui/sharebook_view.png" width="30%" height="30%" />
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part3_ui/sharebook_filter.png" width="30%" height="30%" />
- 
-
-<a id="borrowed">Borrowed Fragment</a>
--------------------
-In borrowed selection, the user's status is the borrower. For each book, the user(not the owner) sends a request to the owner.
-* Book information: Each book in the list contains an image, name, description, status(Pending, owner is deciding; Trade, owner accepted the request; Deny, owner denied the request; Borrowed, have already borrowed), and the name of the owner.
-* If the Book status becomes "Trade". The user can click on the trade status to jump to [Map Activity](#map) and see the location for trading in the map or click the trade item to jump to the [Scan Activity](#scan) to scan the ISBN code for trading confirmation. Same process for returning the book.
-
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part3_ui/borrowed_view.png" width="30%" height="30%" />
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part3_ui/borrowed_filter.png" width="30%" height="30%" />
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/4.png" width="30%" height="30%" />
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/16.png" width="30%" height="30%" />
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/12.png" width="30%" height="30%" />
 
 
-<a id="aed">Add/Edit Book Activity</a>
--------------------
-This page is responsible for adding a book and editing the information. The app allows users to save information about the book, such as book name, author name, ISBN code, and the description of the book. 
-* Image: User can upload a photo of the book.
-* Description field: By clicking the camera in the box, the user can scan the ISBN code to get text descriptions automatically.
-* Status: Show the current status of the book (default is "Available").
-* Ok Button: confirm update to the new data.
-* Back Button: Cancel edition and return back to the main page.
-
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part3_ui/add_edit.png" width="30%" height="30%" />
-  
-
-<a id="sentr">Sent Request Activity</a>
+<a id="sentr">Sent Request to Borrow</a>
 -------------------
 This page shows the send request page.
 
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/image018.png" width="30%" height="30%" />
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/11.png" width="30%" height="30%" />
+ 
+
+<a id="borrowed">Borrowed Books</a>
+-------------------
+In borrowed selection, it shows all books the user borrowed and has sent a request on
+* Book information: Each book has a photo, username, description, owner's name, and status(Request, Accepted, Borrowed).
+* The user can view the profile of the owner by clicking the username of the user. 
+* If the Book status becomes "Request". The user can click view [Map](#map) and see the location for trading. Click the [Scan](#scan) to scan the ISBN code for borrowing confirmation. Same process for returning the book.
+
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/15.png" width="30%" height="30%" />
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/31.png" width="30%" height="30%" />
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/32.png" width="30%" height="30%" />
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/33.png" width="30%" height="30%" />
 
 
-<a id="scan">Scan Activity</a>
+<a id="request">Book Requests</a>
+-------------------
+In borrowed selection, it shows all books the user borrowed and has sent a request on
+* Book information: Each book has a photo, username, description, owner's name, and status(Request, Accepted, Borrowed).
+* The user can view the profile of the owner by clicking the username of the user. 
+* If the Book status becomes "Request". The user can click view [Map](#map) and see the location for trading. Click the [Scan](#scan) to scan the ISBN code for borrowing confirmation. Same process for returning the book.
+
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/15.png" width="30%" height="30%" />
+
+
+<a id="sender">View Request Sender</a>
+------------------
+View all borrowing request senders and their profiles. As well as accepting a request and deny requests
+
+
+<a id="message">Message Notification</a>
+-------------------
+It notifies the user if there is any feedback or decision of the borrowing.
+
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/6.png" width="30%" height="30%" />
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/24.png" width="30%" height="30%" />
+  
+
+<a id="scan">Scan</a>
 -------------------
 This page is responsible for ISBN scanning.
    
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/scan_Activity.png" width="30%" height="30%" />
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/image017.png" width="30%" height="30%" />
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/33.png" width="30%" height="30%" />
+  
 
 
-<a id="map">Map Activity</a>
+<a id="map">Map</a>
 -------------------
 This page shows the location of the owner from whom the user wants to borrow books.
 
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/image019.png" width="30%" height="30%" />
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/32.png" width="30%" height="30%" />
+ 
