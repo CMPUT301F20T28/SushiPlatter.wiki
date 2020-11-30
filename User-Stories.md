@@ -84,6 +84,7 @@ RULE: As a **ROLE**, I want **GOAL**.
 # Storyboard Sequences
 * [Part 2](#p2)
 * [Part 3](#p3)
+* [Part 4](#p4)
 
 <a id="p2">Part 2</a>
 ---
