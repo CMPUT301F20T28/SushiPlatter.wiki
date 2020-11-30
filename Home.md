@@ -31,7 +31,7 @@
 * [Javadoc](https://huuujl.github.io/CMPUT301F20T28.github.io/)
 
 
-## [Project Part 4 -- Final Checkpoint]
+## [Project Part 4 -- Final Checkpoint](https://github.com/CMPUT301F20T28/SushiPlatter/wiki/Project-Part-4----Final-Checkpoint)
 * [UML Diagram]
 * [User Stories]
    * [Story Description]
