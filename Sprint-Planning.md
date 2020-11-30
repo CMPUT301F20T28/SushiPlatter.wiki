@@ -38,57 +38,57 @@
 ## Job Assign
 
 Shanzhi Zhang
-> US 01.02.01	As an owner, I want the book description by scanning it off the book (at least the ISBN).
+> * US 01.02.01	As an owner, I want the book description by scanning it off the book (at least the ISBN).
 >
-> US 07.01.01	As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
+> * US 07.01.01	As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
 >
-> US 07.02.01	As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
+> * US 07.02.01	As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
 >
-> US 06.01.01	As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
+> * US 06.01.01	As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
 >
-> US 06.02.01	As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.
+> * US 06.02.01	As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.
 >
 > Record video. Fix bugs.
 
 #
-Jiabin Fan
-> US 01.05.01	As an owner, I want to view a list of all my books, filtered by status.
->
-> US 05.01.01	As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)
->
-> US 05.02.01	As an owner, I want to decline a request on one of my books.
->
-> US 06.03.01	As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. 
->
-> Record video. Write unit tests.
-
-#
 Jiale Hu
-> US 04.02.01	As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.
+> * US 04.02.01	As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.
 >
-> US 04.03.01	As an owner, I want to be notified of a request.
+> * US 04.03.01	As an owner, I want to be notified of a request.
 >
-> US 05.03.01	As a borrower, I want to be notified of an accepted request.
+> * US 05.03.01	As a borrower, I want to be notified of an accepted request.
 >
-> US 05.04.01	As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.
+> * US 05.04.01	As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.
 >
 > Record video. Draw a user storyboard. Make online Javadoc.
 
 #
+Jiabin Fan
+> * US 01.05.01	As an owner, I want to view a list of all my books, filtered by status.
+>
+> * US 05.01.01	As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)
+>
+> * US 05.02.01	As an owner, I want to decline a request on one of my books.
+>
+> * US 06.03.01	As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. 
+>
+> Record video. Write unit tests.
+
+#
 Zhining He
-> US 01.07.01	As an owner, I want to delete a book in my books.
+> * US 01.07.01	As an owner, I want to delete a book in my books.
 >
-> US 04.04.01	As an owner, I want to view all the requests on one of my books.
+> * US 04.04.01	As an owner, I want to view all the requests on one of my books.
 >
-> US 08.02.01	As an owner, I want to delete any attached photograph for a book of mine.
+> * US 08.02.01	As an owner, I want to delete any attached photograph for a book of mine.
 >
 > Record video. Write intent tests. Update UI. Write Javadoc. Update wiki.
 
 #
 Shenjin Yu
-> US 09.01.01	As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
+> * US 09.01.01	As an owner, I want to specify geolocation on a map of where to receive a book when I accept a request on the book.
 >
-> US 09.02.01	As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
+> * US 09.02.01	As a borrower, I want to view the geolocation of where to receive a book I will be borrowing.
 >
 > Record video. Write unit tests. Run CI.
 
