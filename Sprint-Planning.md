@@ -29,4 +29,6 @@
 * On week 11.26: Finish 08.02.01. 
 * On week 11.27: Finish 09.01 and 09.02. Finished map features. 
 * On week 11.29: Assembled all features, fixed bugs and finished all tests.
-
+## Current Story Points:
+* 129/129
+## Job Assign:
