@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UML.png)
+![](https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/uml.png)
