@@ -99,7 +99,7 @@ In Share selection, it shows all the available books.
 -------------------
 This page shows the send request page.
 
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/11.png" width="30%" height="30%" />
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/16.png" width="30%" height="30%" />
  
 
 <a id="borrowed">Borrowed Books</a>
@@ -122,7 +122,7 @@ In borrowed selection, it shows all books the user borrowed and has sent a reque
 * The user can view the profile of the owner by clicking the username of the user. 
 * If the Book status becomes "Request". The user can click view [Map](#map) and see the location for trading. Click the [Scan](#scan) to scan the ISBN code for borrowing confirmation. Same process for returning the book.
 
-<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/15.png" width="30%" height="30%" />
+<img src="https://github.com/CMPUT301F20T28/SushiPlatter/blob/main/doc/UI_images/Part4_ui/20.png" width="30%" height="30%" />
 
 
 <a id="sender">View Request Sender</a>
